@@ -38,7 +38,7 @@ metadata:
   name: com-avi-dep
   namespace: test
 spec:
-  bucket: we will use `rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
+  bucket: rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
 ```
 
 Commercial Aviation Departures datasets will be mounted under `var/redhat-marketplace/datasets/com-avi-dep` folder in all pods in the `test` namespace
