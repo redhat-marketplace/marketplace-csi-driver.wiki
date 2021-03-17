@@ -63,7 +63,7 @@ spec:
       image: nginx
 ```
 
-With MarketplaceDataset pod selector settings below, 
+With MarketplaceDataset settings below, 
 * Dataset `fortune-500-headquarters` will be made available to `pod2`
 * Dataset `cms-medicare-charges` will be made available to both `pod2` and `pod3`
 * No dataset will be mounted to `pod1`
