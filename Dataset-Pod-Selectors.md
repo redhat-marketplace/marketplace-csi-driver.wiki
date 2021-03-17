@@ -63,7 +63,10 @@ spec:
       image: nginx
 ```
 
-With the settings below, dataset `fortune-500-headquarters` will be made available to `pod2` and dataset `cms-medicare-charges` will be made available to `pod2` and `pod3`. No datasets will be mounted to `pod1`
+With MarketplaceDataset pod selector settings below, 
+* Dataset `fortune-500-headquarters` will be made available to `pod2`
+* Dataset `cms-medicare-charges` will be made available to both `pod2` and `pod3`
+* No dataset will be mounted to `pod1`
 
 ```
 apiVersion: marketplace.redhat.com/v1alpha1
