@@ -1,1 +1,1 @@
-As seen in the previous topic, adding a dataset to a namespace will make it available to all pods in the namespace.
+As seen in the [previous topic](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Mount-Datasets), adding a dataset to a namespace will make it available to all pods in the namespace.
