@@ -4,7 +4,7 @@ Coming soon! You will be able to mount datasets from [Red Hat Marketplace datase
 
 ## Manual mounting of datasets
 
-Use MarketPlaceDataset Custom Resource to set up entitled datasets.
+Use **MarketPlaceDataset** Custom Resource to set up entitled datasets.
 
 ```yaml
 apiVersion: marketplace.redhat.com/v1alpha1
