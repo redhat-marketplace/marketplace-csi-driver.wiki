@@ -1,0 +1,1 @@
+As seen in the previous topic, adding a dataset to a namespace will make it available to all pods in the namespace.
