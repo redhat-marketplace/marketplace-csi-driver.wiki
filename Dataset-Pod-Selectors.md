@@ -33,7 +33,7 @@ metadata:
   namespace: test
 spec:
   containers:
-    - name: csi-rhm-cos-test-nginx
+    - name: nginx
       image: nginx
 ---
 apiVersion: v1
@@ -46,7 +46,7 @@ metadata:
     test-label-2: valueB
 spec:
   containers:
-    - name: csi-rhm-cos-test-nginx
+    - name: nginx
       image: nginx
 ---
 apiVersion: v1
@@ -59,7 +59,7 @@ metadata:
     test-label-2: valueD
 spec:
   containers:
-    - name: csi-rhm-cos-test-nginx
+    - name: nginx
       image: nginx
 ```
 
