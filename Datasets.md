@@ -29,7 +29,9 @@ Commercial Aviation Departures dataset has URL:
 ```
 https://marketplace.redhat.com/commerce/configure?offeringId=9b9ca1f5f1cbef641586bd31bcead44d&editionId=rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
 ```
-To mount this dataset, we will use `rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a` as `BUCKET_NAME` 
+To mount this dataset, we will use `rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a` as `BUCKET_NAME`.
+
+If we apply the yaml below, Commercial Aviation Departures datasets will be mounted under `var/redhat-marketplace/datasets/com-avi-dep` folder in all pods in the `test` namespace
 
 ```
 apiVersion: marketplace.redhat.com/v1alpha1
@@ -40,5 +42,3 @@ metadata:
 spec:
   bucket: rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
 ```
-
-Commercial Aviation Departures datasets will be mounted under `var/redhat-marketplace/datasets/com-avi-dep` folder in all pods in the `test` namespace
