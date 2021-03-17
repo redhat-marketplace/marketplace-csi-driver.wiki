@@ -1,3 +1,5 @@
+The following sections apply only to datasets purchased from Red Hat Marketplace. Mounting will not work if you do not have an active subscription for a dataset.
+
 ## Automatic mounting of datasets
 
 Coming soon! You will be able to mount datasets from [Red Hat Marketplace dataset subscriptions page](https://marketplace.redhat.com/en-us/workspace/datasets)
