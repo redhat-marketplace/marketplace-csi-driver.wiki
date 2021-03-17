@@ -2,6 +2,7 @@
 
 As seen in the [previous topic](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Mount-Datasets), adding a dataset to a namespace will make it available to all pods in the namespace. Pod selectors allow us to target specific pods within a namespace for a given dataset. Pod selectors support both **`matchLabels`** and **`matchExpressions`**. The supported operators for matchExpressions are **`In, NotIn, Exists and DoesNotExist`**
 
+In the sample below, we want dataset `com-avi-dep` to be made available only to pods that have both `tier` label with value `cache`, and `environment` label with either a value of `dev` or `test`
 ```
 apiVersion: marketplace.redhat.com/v1alpha1
 kind: MarketplaceDataset
@@ -20,6 +21,7 @@ spec:
           - "dev"
           - "test"
 ```
+
 
 ## Example
 
