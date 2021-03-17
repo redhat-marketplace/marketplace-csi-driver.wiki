@@ -18,17 +18,27 @@ spec:
 
 * `DATASET_NAME` will be the folder name where dataset bucket will be mounted
 * `NAMESPACE` namespace for dataset resource
-* `BUCKET_NAME` is dataset bucket name _(Note: this is usually the edition Id)_
+* `BUCKET_NAME` is dataset bucket name 
+
+Note:
+`BUCKET_NAME` is `editionId` parameter from URL in Red Hat Marketplace Purchase page. 
 
 **Example:**
+
+Commercial Aviation Departures dataset has URL:
+```
+https://marketplace.redhat.com/commerce/configure?offeringId=9b9ca1f5f1cbef641586bd31bcead44d&editionId=rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
+```
+To mount this dataset, we will use `rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a` as `BUCKET_NAME` 
+
 ```
 apiVersion: marketplace.redhat.com/v1alpha1
 kind: MarketplaceDataset
 metadata:
-  name: us-labor-stats
+  name: com-avi-dep
   namespace: test
 spec:
-  bucket: rhmccp-ae4ac7b9-38e6-4c5f-8e5b-566b7cfed37d
+  bucket: we will use `rhmccp-77a82d75-cd42-4f93-b4a6-42d23ffbf16a
 ```
 
-Bucket `rhmccp-ae4ac7b9-38e6-4c5f-8e5b-566b7cfed37d` will be mounted as `var/redhat-marketplace/datasets/us-labor-stats` folder in all pods in the `test` namespace
+Commercial Aviation Departures datasets will be mounted under `var/redhat-marketplace/datasets/com-avi-dep` folder in all pods in the `test` namespace
