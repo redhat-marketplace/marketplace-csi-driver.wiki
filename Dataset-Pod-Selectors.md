@@ -20,3 +20,81 @@ spec:
           - "dev"
           - "test"
 ```
+
+## Example
+
+Say we have the following Pods in `test` namespace:
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod1
+  namespace: test
+spec:
+  containers:
+    - name: csi-rhm-cos-test-nginx
+      image: nginx
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod2
+  namespace: test
+  labels:
+    test-label-1: valueA
+    test-label-2: valueB
+spec:
+  containers:
+    - name: csi-rhm-cos-test-nginx
+      image: nginx
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod3
+  namespace: test
+  labels:
+    test-label-1: valueC
+    test-label-2: valueD
+spec:
+  containers:
+    - name: csi-rhm-cos-test-nginx
+      image: nginx
+```
+
+With the settings below, dataset `fortune-500-headquarters` will be made available to `pod2` and dataset `cms-medicare-charges` will be made available to `pod2` and `pod3`. No datasets will be mounted to `pod1`
+
+```
+apiVersion: marketplace.redhat.com/v1alpha1
+kind: MarketplaceDataset
+metadata:
+  name: fortune-500-headquarters
+  namespace: test
+spec:
+  bucket: rhmccp-36eee7f7-21df-4748-b68e-ac0a55a1f887
+  podSelectors:
+    - matchLabels:
+        "test-label-1": "valueA"
+        "test-label-2": "valueB"
+---
+apiVersion: marketplace.redhat.com/v1alpha1
+kind: MarketplaceDataset
+metadata:
+  name: cms-medicare-charges
+  namespace: test
+spec:
+  bucket: rhmccp-2f1cb8d0-442b-478f-8847-3d82f9f8144c
+  podSelectors:
+    - matchExpressions:
+      - key: test-label-1
+        operator: In
+        values:
+          - "valueA"
+          - "valueC"
+      - key: test-label-2
+        operator: In
+        values:
+          - "valueB"
+          - "valueD"
+```
