@@ -1,4 +1,4 @@
 # Install and use
 * [Install operator](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Install)
 * [Mount datasets](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Mount-Datasets)
-* [Dataset Pod Selectors](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Dataset-Pod-Selectors)
+* [Dataset pod selectors](https://github.com/redhat-marketplace/marketplace-csi-driver/wiki/Dataset-Pod-Selectors)
