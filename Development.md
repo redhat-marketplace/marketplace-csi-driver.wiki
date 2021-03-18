@@ -53,7 +53,12 @@ Depending on the changes made, you will need to run one or more of the following
   ```
   cd operator
   make devmanifest
-  kubectl apply -f deploy/dev-operator.yaml
+  ```
+
+> **Install operator**
+
+  ```
+  kubectl apply -f operator/deploy/dev-operator.yaml
   ```
 
 > **Deploy CSI Driver**
