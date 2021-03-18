@@ -64,6 +64,6 @@ Depending on the changes made, you will need to run one or more of the following
 > **Deploy CSI Driver**
 
   ```
-  kubectl apply -f operator/config/samples/marketplace_v1alpha1_marketplacecsidriver.yaml
+  kubectl apply -f samples/csi-driver.yaml
   ```
 
