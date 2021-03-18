@@ -48,6 +48,17 @@ Depending on the changes made, you will need to run one or more of the following
 
 ### Deploy to minikube
 
+> **Generate dev manifest**
 
+  ```
+  cd operator
+  make devmanifest
+  kubectl apply -f deploy/dev-operator.yaml
+  ```
 
+> **Deploy CSI Driver**
+
+  ```
+  kubectl apply -f operator/config/samples/marketplace_v1alpha1_marketplacecsidriver.yaml
+  ```
 
