@@ -2,12 +2,16 @@
 
 1. Install operator-sdk
 
-https://sdk.operatorframework.io/docs/installation/
+   https://sdk.operatorframework.io/docs/installation/
 
 2. Install go-bindata
-```
-go get -u github.com/go-bindata/go-bindata/...
-```
+   ```
+   go get -u github.com/go-bindata/go-bindata/...
+   ```
+
+3. Minikube or any k8s/openshift cluster
+
+   https://minikube.sigs.k8s.io/docs/start/
 
 ## Testing
 
@@ -39,5 +43,11 @@ Depending on the changes made, you will need to run one or more of the following
   ```
   cd operator
   make docker-publish
+  make bundle-push
   ```
+
+### Deploy to minikube
+
+
+
 
