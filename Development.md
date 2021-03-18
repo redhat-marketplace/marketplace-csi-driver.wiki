@@ -1,0 +1,43 @@
+## Prerequisites
+
+1. Install operator-sdk
+
+https://sdk.operatorframework.io/docs/installation/
+
+2. Install go-bindata
+```
+go get -u github.com/go-bindata/go-bindata/...
+```
+
+## Testing
+
+### Publish your changes to an image registry
+
+**Set IMAGE_REGISTRY environment variable**
+
+```
+export IMAGE_REGISTRY=<your image registry>
+```
+
+**Publish changes**
+
+Depending on the changes made, you will need to run one or more of the following steps:
+
+> **Publish driver**
+
+  Update `VERSION` in driver/Makefile.
+  ```
+  cd driver
+  make docker-publish
+  ```
+
+> **Publish operator**
+
+  Update `VERSION`, `BUNDLE_IMAGE_VERSION` and `DRIVER_IMAGE_VERSION` in operator/Makefile.
+
+  _**note:** `DRIVER_IMAGE_VERSION` should match version from driver/Makefile_
+  ```
+  cd operator
+  make docker-publish
+  ```
+
