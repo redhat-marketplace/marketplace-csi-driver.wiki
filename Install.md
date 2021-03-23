@@ -11,7 +11,7 @@ oc create secret generic redhat-marketplace-pull-secret -n  openshift-redhat-mar
 
 ## Install
 
-**Note:** Please follow namespace recommendations in the instructions below. This is mandatory for the CSI driver to work properly.
+**Note:** Please follow recommendations in the instructions below. This is mandatory for the CSI driver to work properly.
 
 1. From Operator Hub in your cluster console, install the Red Hat Marketplace Dataset Operator in the **`openshift-operators`** namespace. Installation mode should be **`All namespaces on the cluster`**.
 
