@@ -13,25 +13,36 @@ oc create secret generic redhat-marketplace-pull-secret -n  openshift-redhat-mar
 
 1. Install operator
 
-```sh
-oc apply -f https://raw.githubusercontent.com/redhat-marketplace/marketplace-csi-driver/main/deploy/subscription.yaml
-```
+   ```sh
+   oc apply -f https://raw.githubusercontent.com/redhat-marketplace/marketplace-csi-driver/main/deploy/subscription.yaml
+   ```
 
 2. Verify operator install completed
 
-```sh
-oc get csvs
-```
+   ```sh
+   oc get csvs
+   ```
 
-You should see dataset operator with *PHASE* `Succeeded`, for example:
-```sh
-NAME                      DISPLAY                                VERSION   REPLACES   PHASE
-dataset-operator.v1.0.1   Red Hat Marketplace Dataset Operator   1.0.1                Succeeded
-```
+   You should see dataset operator with *PHASE* `Succeeded`, for example:
+   ```sh
+   NAME                      DISPLAY                                VERSION   REPLACES   PHASE
+   dataset-operator.v1.0.1   Red Hat Marketplace Dataset Operator   1.0.1                Succeeded
+   ```
 
 3. Install driver
 
-```sh
-oc apply -f https://raw.githubusercontent.com/redhat-marketplace/marketplace-csi-driver/main/deploy/csidriver.yaml
-```
+   ```sh
+   oc apply -f https://raw.githubusercontent.com/redhat-marketplace/marketplace-csi-driver/main/deploy/csidriver.yaml
+   ```
 
+4. Verify driver install completed
+
+   ```sh
+   oc get marketplacecsidrivers -n openshift-redhat-marketplace
+   ```
+
+   You should see both `True` for both `INSTALL_STATUS` and `DRIVER_STATUS`
+   ```sh
+   NAME                   INSTALL_STATUS   DRIVER_STATUS
+   marketplacecsidriver   True             True
+   ```
