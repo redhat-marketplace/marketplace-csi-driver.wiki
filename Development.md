@@ -64,6 +64,6 @@ Depending on the changes made, you will need to run one or more of the following
 > **Deploy CSI Driver**
 
   ```
-  kubectl apply -f samples/csi-driver.yaml
+  kubectl apply -f deploy/csidriver.yaml
   ```
 
