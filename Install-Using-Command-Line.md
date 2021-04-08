@@ -20,7 +20,7 @@ oc create secret generic redhat-marketplace-pull-secret -n  openshift-redhat-mar
 2. Verify operator install completed
 
    ```sh
-   oc get csvs
+   oc get csvs -n openshift-operators | grep "Red Hat Marketplace Dataset Operator"
    ```
 
    You should see dataset operator with *PHASE* `Succeeded`, for example:
