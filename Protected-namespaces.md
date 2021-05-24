@@ -6,7 +6,7 @@ If there is a need to mount dataset volume in a Pod in any of these namespaces, 
 apiVersion: v1
 kind: Pod
 metadata:
-  name: csi-rhm-cos-nginx-manual
+  name: <pod-name>
 spec:
   containers:
     - name: <container-name>
