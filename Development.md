@@ -9,7 +9,7 @@
    go get -u github.com/go-bindata/go-bindata/...
    ```
 
-3. CRC or any k8s/openshift cluster
+3. CRC or OpenShift cluster
 
 
 ## Testing
