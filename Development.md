@@ -9,9 +9,8 @@
    go get -u github.com/go-bindata/go-bindata/...
    ```
 
-3. Minikube or any k8s/openshift cluster
+3. CRC or any k8s/openshift cluster
 
-   https://minikube.sigs.k8s.io/docs/start/
 
 ## Testing
 
@@ -46,7 +45,7 @@ Depending on the changes made, you will need to run one or more of the following
   make bundle-push
   ```
 
-### Deploy to minikube
+### Deploy 
 
 > **Generate dev manifest**
 
